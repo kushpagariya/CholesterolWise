@@ -11,7 +11,6 @@ export default defineConfig({
       output: {
         manualChunks(id) {
           if (id.includes('node_modules/three/') || id.includes('node_modules/@react-three/')) return 'three-scene';
-          if (id.includes('node_modules/chart.js/')) return 'charts';
         },
       },
     },

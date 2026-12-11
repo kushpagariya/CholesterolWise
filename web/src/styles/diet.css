@@ -1,0 +1,96 @@
+.dp-page{--dp-accent:#34998f;--dp-soft:#eaf5f3}
+.dp-intro-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.dp-pill{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:#eaf5f3;color:#25766d;border:1px solid #cde7e3;font-size:13px;font-weight:600}
+.dp-print{gap:8px}
+.dp-page ul,.dp-page ol{list-style:none;margin:0;padding:0}
+.dp-page h2,.dp-page h3{color:#061a2b}
+
+.dp-banner{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid #dfe8ef;border-left:4px solid #2489ed;border-radius:10px;padding:16px 22px;margin-bottom:20px}
+.dp-banner-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#e8f2fd;color:#2489ed;flex:none}
+.dp-banner>div:nth-child(2){flex:1;min-width:240px}
+.dp-banner h2{font-size:19px;line-height:1.4;letter-spacing:-.3px;font-weight:650}
+.dp-banner p{font-size:14px;color:#718296;line-height:1.7;margin-top:4px}
+.dp-banner-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+
+.dp-hero{background:linear-gradient(135deg,#061a2b,#0e3552);color:#d7e6f2;border-radius:10px;padding:22px 26px;margin-bottom:24px}
+.dp-hero h2{color:#fff;font-size:22px;line-height:1.4;letter-spacing:-.5px;font-weight:650;margin:8px 0 12px}
+.dp-hero .dp-focus li{color:#d7e6f2}
+.dp-hero .dp-focus svg{color:#7fd1c6}
+.dp-focus{display:grid;gap:9px}
+.dp-focus li{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.6;color:#304d68}
+.dp-focus svg{flex:none;margin-top:4px;color:#34998f}
+
+.dp-section{background:#fff;border:1px solid #dfe8ef;border-top:3px solid var(--dp-accent);border-radius:10px;padding:20px 22px;margin-bottom:24px}
+.dp-tone-teal{--dp-accent:#34998f;--dp-soft:#eaf5f3}
+.dp-tone-amber{--dp-accent:#d9962b;--dp-soft:#fdf3e1}
+.dp-tone-blue{--dp-accent:#2489ed;--dp-soft:#e8f2fd}
+.dp-tone-navy{--dp-accent:#061a2b;--dp-soft:#eef3f7}
+.dp-section-head{margin-bottom:14px}
+.dp-section-head h2{font-size:20px;letter-spacing:-.6px;font-weight:650;line-height:1.35}
+.dp-section-head p{font-size:14px;color:#718296;line-height:1.7;margin-top:4px}
+
+.dp-two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.dp-two>.dp-section{margin-bottom:24px}
+.dp-cards{display:grid;gap:8px}
+.dp-card{display:flex;gap:12px;align-items:center;background:var(--dp-soft);border-radius:8px;padding:10px 12px;break-inside:avoid}
+.dp-card-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:#fff;color:var(--dp-accent);flex:none}
+.dp-card h3{font-size:15px;font-weight:650;line-height:1.35}
+.dp-card p{font-size:13px;line-height:1.45;color:#5b7288}
+.dp-swaps{display:grid;gap:6px}
+.dp-swaps li{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:9px 12px;border:1px solid #e5edf3;border-radius:8px;background:#f8fafc;font-size:14px;break-inside:avoid}
+.dp-swap-from{color:#9a6a12;text-decoration:line-through;text-decoration-color:#d9962b66}
+.dp-swap-to{color:#25766d;font-weight:600}
+.dp-swap-arrow{color:#8fb1cf}
+.dp-targets{display:grid;gap:6px}
+.dp-targets li{display:flex;gap:10px;align-items:center;font-size:14px;color:#304d68;padding:4px 0}
+.dp-targets li>span{display:grid;place-items:center;flex:none;width:20px;height:20px;border-radius:50%;background:#34998f;color:#fff}
+.dp-life{display:grid;gap:6px;margin-top:14px;padding-top:14px!important;border-top:1px dashed #c8d6e0}
+.dp-life li{display:flex;gap:10px;align-items:center;font-size:13px;color:#5b7288}
+.dp-life svg{flex:none;color:#2489ed}
+.dp-toggle{display:inline-flex;padding:4px;border:1px solid #dfe8ef;border-radius:8px;background:#f3f7fa;margin-bottom:20px}
+.dp-toggle button{padding:10px 18px;min-height:44px;border-radius:6px;font-size:14px;font-weight:600;color:#5b7288;border:0;background:transparent;cursor:pointer}
+.dp-toggle button[aria-pressed="true"]{background:#fff;color:#2489ed;box-shadow:0 1px 4px #102f4a1f}
+.dp-toggle button:focus-visible,.dp-sources summary:focus-visible{outline:2px solid #2489ed;outline-offset:2px}
+
+.dp-timeline{position:relative;display:grid;gap:0;padding-left:6px}
+.dp-timeline:before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:2px;background:#cfe0ee}
+.dp-timeline li{position:relative;display:grid;grid-template-columns:150px 1fr;gap:18px;padding:9px 0 12px 32px;break-inside:avoid}
+.dp-timeline li:before{content:"";position:absolute;left:0;top:19px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid #2489ed;box-sizing:content-box;margin-left:0}
+.dp-time b{display:block;font-size:15px;color:#061a2b}
+.dp-time small{font-size:12px;color:#718296}
+.dp-timeline p{font-size:15px;line-height:1.7;color:#304d68}
+
+.dp-cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid #dfe8ef;border-radius:10px;padding:22px 26px;margin-bottom:24px}
+.dp-cta>div{flex:1;min-width:220px}
+.dp-cta h3{font-size:18px;font-weight:650}
+.dp-cta p{font-size:14px;color:#718296;margin-top:3px}
+
+.dp-sources{font-size:13px;color:#718296;line-height:1.7}
+.dp-sources summary{cursor:pointer;color:#061a2b;font-weight:600;min-height:32px}
+.dp-sources>div{display:flex;flex-wrap:wrap;gap:8px 18px;margin:8px 0}
+.dp-sources .source-link{font-size:13px}
+
+@media(max-width:700px){
+  .dp-section{padding:16px 14px}
+  .dp-hero{padding:22px 18px}
+  .dp-hero h2{font-size:19px}
+  .dp-banner{padding:18px}
+  .dp-two{grid-template-columns:1fr;gap:0}
+  .dp-timeline li{grid-template-columns:1fr;gap:2px}
+  .dp-toggle{display:flex}
+  .dp-toggle button{flex:1;padding:10px 8px}
+  .dp-banner-actions .button,.dp-cta .button{width:100%}
+}
+
+@media print{
+  .dp-print,.dp-banner-actions,.dp-toggle,.dp-cta{display:none!important}
+  .dp-section{border-radius:0;padding:14px 0;border-left:0;border-right:0;margin-bottom:12px}
+  .dp-hero{background:#fff;color:#122b43;border:1px solid #ccc}
+  .dp-hero h2,.dp-hero .dp-focus li{color:#122b43}
+  .dp-card:hover{transform:none;box-shadow:none}
+  .dp-two{grid-template-columns:1fr 1fr}
+}
+
+/* switch lives in the page header (top right) */
+.dp-intro-actions .dp-toggle{margin-bottom:0;background:#fff}
+.dp-intro-actions .dp-toggle button{white-space:nowrap;padding:10px 16px}
